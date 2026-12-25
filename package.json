@@ -1,0 +1,31 @@
+{
+  "name": "atelier-des-monstres",
+  "version": "1.0.0",
+  "description": "Jeu de défense où l'on crée ses propres monstres",
+  "author": "Atelier des monstres",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable --publish never"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.0",
+    "@capacitor/cli": "6.2.0",
+    "@capacitor/core": "6.2.0"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.atelier.monstres",
+    "productName": "Atelier des monstres",
+    "files": ["electron/**/*", "www/**/*", "package.json"],
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "Atelier-des-monstres.exe"
+    }
+  }
+}

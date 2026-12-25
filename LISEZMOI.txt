@@ -1,0 +1,26 @@
+ATELIER DES MONSTRES : fabriquer l'APK et le .EXE
+=================================================
+
+Rien à installer sur ton Mac. GitHub construit les deux fichiers pour toi, gratuitement.
+
+1. Crée un compte gratuit sur github.com
+2. Clique sur "+" en haut à droite, puis "New repository".
+   Nom : atelier-des-monstres. Laisse "Public" ou "Private", puis "Create repository".
+3. Sur la page du dépôt, clique sur "uploading an existing file".
+4. Glisse TOUT le contenu de ce dossier dans la page, y compris le dossier caché ".github".
+   Sur Mac, dans le Finder, appuie sur Cmd + Maj + point pour voir les dossiers cachés.
+5. Clique sur "Commit changes".
+6. Ouvre l'onglet "Actions". La construction démarre toute seule (5 à 10 minutes).
+   Si rien ne démarre : "Construire APK et EXE" à gauche, puis "Run workflow".
+7. Quand c'est vert, clique sur la construction terminée. En bas, dans "Artifacts" :
+   - Atelier-des-monstres-APK : un zip avec app-debug.apk
+   - Atelier-des-monstres-EXE : un zip avec Atelier-des-monstres.exe
+
+Installer l'APK : envoie app-debug.apk sur ton téléphone, ouvre-le et autorise
+l'installation depuis cette source si Android le demande.
+
+Lancer le .exe : double-clic, rien à installer. Si Windows affiche "Windows a protégé
+votre ordinateur", clique sur "Informations complémentaires" puis "Exécuter quand même"
+(le fichier n'est pas signé, ce qui est normal).
+
+Si une construction échoue (croix rouge), clique dessus et envoie-moi le message d'erreur.
